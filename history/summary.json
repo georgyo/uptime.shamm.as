@@ -12,8 +12,8 @@
     "uptimeYear": "100.00%",
     "time": 324,
     "timeDay": 182,
-    "timeWeek": 200,
-    "timeMonth": 237,
+    "timeWeek": 185,
+    "timeMonth": 241,
     "timeYear": 296,
     "dailyMinutesDown": {
       "2026-03-30": 19
@@ -33,8 +33,8 @@
     "time": 586,
     "timeDay": 245,
     "timeWeek": 335,
-    "timeMonth": 331,
-    "timeYear": 477,
+    "timeMonth": 330,
+    "timeYear": 478,
     "dailyMinutesDown": {
       "2026-01-10": 10,
       "2026-01-28": 17,
@@ -75,8 +75,8 @@
     "uptimeYear": "99.99%",
     "time": 267,
     "timeDay": 114,
-    "timeWeek": 150,
-    "timeMonth": 143,
+    "timeWeek": 164,
+    "timeMonth": 145,
     "timeYear": 244,
     "dailyMinutesDown": {
       "2026-03-27": 38
@@ -95,8 +95,8 @@
     "uptimeYear": "99.93%",
     "time": 264,
     "timeDay": 95,
-    "timeWeek": 236,
-    "timeMonth": 208,
+    "timeWeek": 232,
+    "timeMonth": 213,
     "timeYear": 252,
     "dailyMinutesDown": {
       "2026-01-24": 13,
@@ -121,8 +121,8 @@
     "uptimeYear": "99.93%",
     "time": 320,
     "timeDay": 113,
-    "timeWeek": 328,
-    "timeMonth": 360,
+    "timeWeek": 340,
+    "timeMonth": 365,
     "timeYear": 309,
     "dailyMinutesDown": {
       "2026-01-24": 13,
@@ -146,8 +146,8 @@
     "uptimeYear": "100.00%",
     "time": 251,
     "timeDay": 65,
-    "timeWeek": 229,
-    "timeMonth": 215,
+    "timeWeek": 227,
+    "timeMonth": 220,
     "timeYear": 216,
     "dailyMinutesDown": {
       "2026-04-03": 21
@@ -166,8 +166,8 @@
     "uptimeYear": "99.98%",
     "time": 244,
     "timeDay": 124,
-    "timeWeek": 171,
-    "timeMonth": 169,
+    "timeWeek": 169,
+    "timeMonth": 171,
     "timeYear": 203,
     "dailyMinutesDown": {
       "2026-02-10": 27,
@@ -188,8 +188,8 @@
     "uptimeYear": "99.99%",
     "time": 237,
     "timeDay": 180,
-    "timeWeek": 215,
-    "timeMonth": 192,
+    "timeWeek": 205,
+    "timeMonth": 196,
     "timeYear": 237,
     "dailyMinutesDown": {
       "2026-03-22": 16,
@@ -202,15 +202,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/auth.shamm.as.ico",
     "slug": "shammas-auth",
     "status": "up",
-    "uptime": "99.97%",
+    "uptime": "99.98%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.97%",
+    "uptimeYear": "99.98%",
     "time": 198,
     "timeDay": 208,
-    "timeWeek": 253,
-    "timeMonth": 250,
+    "timeWeek": 245,
+    "timeMonth": 227,
     "timeYear": 198,
     "dailyMinutesDown": {
       "2026-04-03": 63,
@@ -224,20 +224,21 @@
     "icon": "https://icons.duckduckgo.com/ip3/avalon.onl.ico",
     "slug": "avalon",
     "status": "up",
-    "uptime": "99.85%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.85%",
-    "time": 2609,
-    "timeDay": 166,
-    "timeWeek": 17956,
-    "timeMonth": 16888,
-    "timeYear": 2609,
+    "uptime": "99.79%",
+    "uptimeDay": "85.09%",
+    "uptimeWeek": "97.87%",
+    "uptimeMonth": "99.51%",
+    "uptimeYear": "99.79%",
+    "time": 2592,
+    "timeDay": 199,
+    "timeWeek": 10754,
+    "timeMonth": 15048,
+    "timeYear": 2592,
     "dailyMinutesDown": {
       "2026-04-03": 40,
       "2026-04-04": 53,
-      "2026-11-17": 513
+      "2026-11-17": 513,
+      "2026-12-18": 215
     }
   }
 ]
