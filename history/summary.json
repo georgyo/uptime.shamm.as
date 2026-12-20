@@ -24,16 +24,16 @@
     "url": "https://wiki.nycresistor.com",
     "icon": "https://icons.duckduckgo.com/ip3/wiki.nycresistor.com.ico",
     "slug": "nyc-resistor-wiki",
-    "status": "down",
+    "status": "up",
     "uptime": "99.60%",
-    "uptimeDay": "92.59%",
-    "uptimeWeek": "98.19%",
-    "uptimeMonth": "99.58%",
-    "uptimeYear": "99.20%",
-    "time": 585,
-    "timeDay": 234,
-    "timeWeek": 270,
-    "timeMonth": 306,
+    "uptimeDay": "85.66%",
+    "uptimeWeek": "96.15%",
+    "uptimeMonth": "99.11%",
+    "uptimeYear": "99.17%",
+    "time": 584,
+    "timeDay": 259,
+    "timeWeek": 277,
+    "timeMonth": 307,
     "timeYear": 475,
     "dailyMinutesDown": {
       "2026-01-10": 10,
@@ -61,7 +61,7 @@
       "2026-10-23": 498,
       "2026-11-05": 441,
       "2026-12-19": 182,
-      "2026-12-20": 0
+      "2026-12-20": 207
     }
   },
   {
@@ -125,7 +125,7 @@
     "timeDay": 247,
     "timeWeek": 333,
     "timeMonth": 356,
-    "timeYear": 309,
+    "timeYear": 308,
     "dailyMinutesDown": {
       "2026-01-24": 13,
       "2026-02-10": 49,
@@ -150,7 +150,7 @@
     "timeDay": 291,
     "timeWeek": 203,
     "timeMonth": 218,
-    "timeYear": 215,
+    "timeYear": 214,
     "dailyMinutesDown": {
       "2026-04-03": 21
     }
