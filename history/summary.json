@@ -182,21 +182,21 @@
     "url": "https://forge.scalable.io/api/v1/version",
     "icon": "https://icons.duckduckgo.com/ip3/forge.scalable.io.ico",
     "slug": "forge",
-    "status": "down",
-    "uptime": "99.99%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.99%",
+    "status": "up",
+    "uptime": "99.91%",
+    "uptimeDay": "77.69%",
+    "uptimeWeek": "96.81%",
+    "uptimeMonth": "99.27%",
+    "uptimeYear": "99.91%",
     "time": 236,
-    "timeDay": 103,
+    "timeDay": 154,
     "timeWeek": 203,
     "timeMonth": 200,
     "timeYear": 236,
     "dailyMinutesDown": {
       "2026-03-22": 16,
       "2026-04-03": 21,
-      "2026-12-23": 1
+      "2026-12-23": 321
     }
   },
   {
